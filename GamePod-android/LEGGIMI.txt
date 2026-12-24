@@ -1,0 +1,14 @@
+GamePod - progetto Android (WebView con l'emulatore incluso, funziona senza internet)
+
+1. Crea un nuovo repository su GitHub (per esempio "gamepod-android").
+2. Carica TUTTO il contenuto di questa cartella, compresa la cartella nascosta .github.
+   Se .github non risulta caricata: Add file > Create new file, scrivi
+   .github/workflows/build-apk.yml e incolla il contenuto del file omonimo.
+3. Apri la scheda Actions: la compilazione parte da sola (oppure Run workflow).
+   Dura circa 3-5 minuti.
+4. A fine lavoro apri l'esecuzione e scarica "GamePod-apk" in fondo alla pagina.
+   Estrai lo zip: dentro c'e' l'APK. Aprilo dal tablet e consenti l'installazione da questa fonte.
+
+Aggiornare l'app: sostituisci app/src/main/assets/index.html con la nuova versione e fai commit.
+L'APK nuovo si installa sopra il vecchio senza perdere giochi e salvataggi.
+Non cambiare il file gamepod.keystore: serve a firmare gli aggiornamenti.
